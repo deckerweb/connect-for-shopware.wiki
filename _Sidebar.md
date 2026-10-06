@@ -1,7 +1,7 @@
 [Home](Home)
 
-[Deutsch](https://github.com/deckerweb/connect-for-shopware/wiki/Deutsch) · [English](https://github.com/deckerweb/connect-for-shopware/wiki/English)
+[Deutsch](Deutsch) · [English](English)
 
-[FAQ Deutsch](https://github.com/deckerweb/connect-for-shopware/wiki/FAQ-Deutsch) · [FAQ English](https://github.com/deckerweb/connect-for-shopware/wiki/FAQ-English)
+[FAQ Deutsch](FAQ-Deutsch) · [FAQ English](FAQ-English)
 
 [Changelog Deutsch](Changelog-Deutsch) · [Changelog English](Changelog-English)
