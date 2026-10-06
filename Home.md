@@ -1,7 +1,5 @@
 # Connect for Shopware
 
-[Deutsch](Deutsch) · [English](English)
+[Deutsch](https://github.com/deckerweb/connect-for-shopware/wiki/Deutsch) · [English](https://github.com/deckerweb/connect-for-shopware/wiki/English)
 
-[FAQ Deutsch](FAQ-Deutsch) · [FAQ English](FAQ-English)
-
-[GitHub Releases](https://github.com/deckerweb/connect-for-shopware/releases)
+[FAQ Deutsch](https://github.com/deckerweb/connect-for-shopware/wiki/FAQ-Deutsch) · [FAQ English](https://github.com/deckerweb/connect-for-shopware/wiki/FAQ-English)
