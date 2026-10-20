@@ -4,7 +4,7 @@
 
 **Your shop. Your content. Connected.** · **Dein Shop. Deine Inhalte. Verbunden.**
 
-[English](English.md) · [Deutsch](Deutsch.md)
+[English](English) · [Deutsch](Deutsch)
 
 Products and variants in native Gutenberg blocks and Bricks elements. Shopware supplies the catalog, prices and dynamic-group rules. No duplicate product maintenance, WordPress cart or checkout.
 
@@ -12,15 +12,15 @@ Produkte und Varianten in nativen Gutenberg-Blöcken und Bricks-Elementen. Shopw
 
 ## English
 
-- [Setup and guide](English.md): connection, product cards, grids and optional Components.
-- [FAQ by topic](FAQ-English.md): everyday use, permissions, caching and Multisite.
-- [Changelog](Changelog-English.md): published versions and relevant changes.
+- [Setup and guide](English): connection, product cards, grids and optional Components.
+- [FAQ by topic](FAQ-English): everyday use, permissions, caching and Multisite.
+- [Changelog](Changelog-English): published versions and relevant changes.
 
 ## Deutsch
 
-- [Einrichtung und Anleitung](Deutsch.md): Verbindung, Produktkarten, Raster und optionale Components.
-- [Fragen nach Themen](FAQ-Deutsch.md): Alltag, Berechtigungen, Cache und Multisite.
-- [Änderungsverlauf](Changelog-Deutsch.md): Veröffentlichungen und relevante Änderungen.
+- [Einrichtung und Anleitung](Deutsch): Verbindung, Produktkarten, Raster und optionale Components.
+- [Fragen nach Themen](FAQ-Deutsch): Alltag, Berechtigungen, Cache und Multisite.
+- [Änderungsverlauf](Changelog-Deutsch): Veröffentlichungen und relevante Änderungen.
 
 [Downloads](https://github.com/deckerweb/connect-for-shopware/releases/latest) · [Issues](https://github.com/deckerweb/connect-for-shopware/issues) · [Private security reporting / Sicherheitsmeldung](https://github.com/deckerweb/connect-for-shopware/security/advisories/new)
 
