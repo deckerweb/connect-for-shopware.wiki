@@ -105,3 +105,8 @@ Die Einrichtungscheckliste verwendet gespeicherte Einstellungen und den letzten 
 Die Übertragung exportiert nur Shop-/API-Adresse, Cache-Dauer und die Option zur Seiten-Cache-Leerung. Schlüssel, Artikelzuordnungen, Components und Library-Einstellungen bleiben ausgeschlossen. JSON in den Einstellungen einfügen, aktuelle und importierte Werte prüfen und erst danach übernehmen. Die Vorschau gilt zehn Minuten und ist an Benutzer, Website und unveränderte Einstellungen gebunden. Bei Änderungen eine neue Vorschau erstellen. Den passenden Schlüssel auf dem Zielserver getrennt bereitstellen und anschließend die Verbindung testen.
 
 Produktdaten werden zusätzlich zum vorhandenen Cache innerhalb eines Repository-/Seitenaufrufs wiederverwendet. Gezielte Aktualisierungen und Website-Wechsel haben getrennte Generationen, damit keine vorherige Auswahl im Arbeitsspeicher weiterverwendet wird.
+
+
+## Hilfe und Sicherheit
+
+Nachvollziehbare Probleme ohne Sicherheitsbezug unter [Issues](https://github.com/deckerweb/connect-for-shopware/issues) melden; für Fragen stehen [Discussions](https://github.com/deckerweb/connect-for-shopware/discussions) bereit. Sicherheitslücken vertraulich über die [Sicherheitsrichtlinie](https://github.com/deckerweb/connect-for-shopware/security/policy) melden. Keine Zugangsdaten oder vertraulichen Shop-Daten veröffentlichen.

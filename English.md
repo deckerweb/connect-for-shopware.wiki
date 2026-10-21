@@ -105,3 +105,8 @@ The setup checklist uses saved settings and the last explicit connection test; i
 Transfer connection settings exports only shop/API URLs, cache lifetime and the page-cache purge preference. Keys, article assignments, Components and Library settings are excluded. Paste the JSON into settings and review the current/imported values before applying. A preview expires after ten minutes and is bound to the current user, site and unchanged settings. If any of these change, generate a new preview. Provide the destination shop key separately on the server, then test the connection.
 
 Product results are reused within one repository/page request as well as through the existing persistent cache. Scoped refreshes and site switches use separate generations so a memo cannot retain a previous selection after refresh.
+
+
+## Help and security
+
+Report reproducible non-security problems through [Issues](https://github.com/deckerweb/connect-for-shopware/issues) or use [Discussions](https://github.com/deckerweb/connect-for-shopware/discussions) for questions. Report vulnerabilities privately using the [security policy](https://github.com/deckerweb/connect-for-shopware/security/policy). Do not publish credentials or confidential shop data.
