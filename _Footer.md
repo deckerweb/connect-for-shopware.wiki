@@ -1,6 +1,6 @@
 **Connect for Shopware · Documentation / Dokumentation**
 
-[Wiki home / Wiki-Startseite](Home) · [Repository](https://github.com/deckerweb/connect-for-shopware) · [Downloads & Releases](https://github.com/deckerweb/connect-for-shopware/releases)
+[Website EN](https://deckerwebplugins.com/en/plugins/connect-for-shopware/) · [Website DE](https://deckerwebplugins.com/de/plugins/connect-for-shopware/) · [Wiki home / Wiki-Startseite](Home) · [Repository](https://github.com/deckerweb/connect-for-shopware) · [Downloads & Releases](https://github.com/deckerweb/connect-for-shopware/releases)
 
 [Help & bugs / Hilfe & Fehler](https://github.com/deckerweb/connect-for-shopware/issues) · [Discussions / Austausch](https://github.com/deckerweb/connect-for-shopware/discussions) · [Security / Sicherheit](https://github.com/deckerweb/connect-for-shopware/security/policy)
 

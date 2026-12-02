@@ -12,13 +12,15 @@ Produkte und Varianten in nativen Gutenberg-Blöcken und Bricks-Elementen. Shopw
 
 ## English
 
-- [Setup and guide](English): connection, product cards, grids and optional Components.
+- [Start here: connect your shop](Setup-English) → [insert a Gutenberg product](Gutenberg-English).
+- [All step-by-step guides](English).
 - [FAQ by topic](FAQ-English): everyday use, permissions, caching and Multisite.
 - [Changelog](Changelog-English): published versions and relevant changes.
 
 ## Deutsch
 
-- [Einrichtung und Anleitung](Deutsch): Verbindung, Produktkarten, Raster und optionale Components.
+- [Hier starten: Shop verbinden](Setup-Deutsch) → [Gutenberg-Produkt einfügen](Gutenberg-Deutsch).
+- [Alle Schritt-für-Schritt-Anleitungen](Deutsch).
 - [Fragen nach Themen](FAQ-Deutsch): Alltag, Berechtigungen, Cache und Multisite.
 - [Änderungsverlauf](Changelog-Deutsch): Veröffentlichungen und relevante Änderungen.
 

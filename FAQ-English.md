@@ -52,3 +52,13 @@
 **Does checking remove unavailable products?** No. Checks report missing resources separately from temporary failures. Edit the linked article to replace a selection.
 
 **Can an export contain the key?** No. Only four allowlisted connection/cache settings are exported; unknown or secret fields are rejected on import.
+
+## Step-by-step guides
+
+- [1. Connect the shop](Setup-English)
+- [2. Insert a Gutenberg product](Gutenberg-English)
+- [3. Assign article products](Related-English)
+- [4. Display dynamic product groups](Grids-English)
+- [5. Use Bricks](Bricks-English)
+- [Frontend examples](Examples-English)
+- [Advanced reference](Reference-English)

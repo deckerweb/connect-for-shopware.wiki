@@ -52,3 +52,13 @@
 **Entfernt die Prüfung nicht verfügbare Produkte?** Nein. Fehlende Daten werden von Verbindungsfehlern unterschieden. Zum Ersetzen den verlinkten Artikel bearbeiten.
 
 **Kann der Export einen Schlüssel enthalten?** Nein. Nur vier erlaubte Verbindungs-/Cache-Einstellungen werden exportiert; unbekannte Felder oder Schlüssel werden beim Import abgewiesen.
+
+## Schritt-für-Schritt-Anleitungen
+
+- [1. Shop verbinden](Setup-Deutsch)
+- [2. Gutenberg-Produkt einfügen](Gutenberg-Deutsch)
+- [3. Artikelprodukte zuordnen](Related-Deutsch)
+- [4. Dynamische Produktgruppen anzeigen](Grids-Deutsch)
+- [5. Bricks verwenden](Bricks-Deutsch)
+- [Frontend-Beispiele](Examples-Deutsch)
+- [Erweiterte Referenz](Reference-Deutsch)
